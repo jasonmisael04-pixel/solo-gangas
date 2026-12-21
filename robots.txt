@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jasonmisael04-pixel.github.io/solo-gangas/sitemap.xml
